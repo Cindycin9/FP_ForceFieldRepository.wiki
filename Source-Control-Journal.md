@@ -11,21 +11,29 @@ https://www.youtube.com/watch?v=jsPI6nRn1_I
 
 To start the development, I researched and gathered Youtube videos and previous sources I found for my case study about how force fields were implemented by games like Halo 3, (& Halo 4), Dune awakening and Overwatch. For the first prototype, I want to implement a shield with very basic effects and how efficiently I can adjust the maintenance of the effects.
 
-Following the tutorial "Advanced Reactive Force Fields - with Niagara in UE5" by UnrealCG, I started the basic layout of the forcefield using a Sphere and applying a Material and Blueprint to it.
+
 
 
 **Week 2**
-Developing Prototype 1
-Going off of last weeks development, I added a basic animation to showcase the Force field appearing and disappearing using a Timeline in the Force Field Blueprint. I like the option to have the Force Field have an indication of it activating and deactivating / If it isn't broken first. Finally doing the first SFX, I added a timeline for the 'Bounce' effect. Adjusting the duration and scale of the value, I attached the Bounce timeline to the Spawn System at Location node. Creating a Set Scalar Parameter Value On Materials I conjoined the Bounce Alpha to the Bounce timeline, enabling me to adjust the value of the Bounce. 
+_**Developing Prototype 1**_
+Following the tutorial "Advanced Reactive Force Fields - with Niagara in UE5" by UnrealCG, I started the basic layout of the force field using a Sphere and applying a Material and Blueprint to it. For the texture of the force field I needed 4 main areas of each texture to give it that 'futuristic' look. 
+An issue I came across was not having the matching textures as the tutorial. This threw me off for a while, until i fixed the 'placeholder' textures I added by importing the Engine content.
 
- finished the Material layout of the force field ready for the Niagara emitter system to be applied to the Force Field Blueprint.
+
 
 **Week 3**
-Mid development
+_**Finishing Prototype 1**_
+
+Going off of last weeks development, I added a basic animation to showcase the Force field appearing and disappearing using a Timeline in the Force Field Blueprint. I like the option to have the Force Field have an indication of it activating and deactivating / If it isn't broken first. Finally doing the first SFX, I added a timeline for the 'Bounce' effect. Adjusting the duration and scale of the value, I attached the Bounce timeline to the Spawn System at Location node. Creating a Set Scalar Parameter Value On Materials I conjoined the Bounce Alpha to the Bounce timeline, enabling me to adjust the value of the Bounce. 
+An issue I've now realized is I have no projectile in the scene to play test the actual force field. When creating the project, I accidentally made it third-person instead of first person (With the Variant shooter content). I tried troubleshooting by attempting to add a simple weapon into the project. However, I couldn't find any tutorials online on how to import a weapon into a third person project. My last resort was to create a new first person project with the Variant Shooter content turned on so I could manually shoot the force field. Therefore, I had to create a new repository and re-added the content. The bounce VFX seemed to be working, now I can continue with adding the Niagara system to finish the force field. 
 
 
 **Week 4 **
-Finished Prototype 1 + Presentation feedback
+_Presentation_
+
+Onto the main SFX of the Force Field, I added a Niagara system for the Impact effect and a Niagara system for the ground of the object. 
+
+
 
 
 
