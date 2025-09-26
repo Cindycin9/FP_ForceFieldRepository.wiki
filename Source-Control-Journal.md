@@ -4,7 +4,7 @@ This project was made using Unreal Engine 5.6.
 The goal of this project was to develop prototypes of the responsiveness in SFX shields. For each sprint, I want at least 1 prototype to showcase and gather feedback to iterate and improve my approach/prototype. 
 
 
-**Week 1**
+* **Week 1**
 _**Development research + resources**_
 
 https://www.youtube.com/watch?v=8QI6WLbrFEY
@@ -16,7 +16,7 @@ To start the development, I researched and gathered Youtube videos and previous 
 
 
 
-**Week 2**
+* **Week 2**
 _**Developing Prototype 1**_
 
 Following the tutorial "Advanced Reactive Force Fields - with Niagara in UE5" by UnrealCG, I started the basic layout of the force field using a Sphere and applying a Material and Blueprint to it. For the texture of the force field I needed 4 main areas of each texture to give it that 'futuristic' look. 
@@ -26,7 +26,7 @@ An issue I came across was not having the matching textures as the tutorial. Thi
 
 
 
-**Week 3**
+* **Week 3**
 _**Finishing Prototype 1**_
 
 Going off of last weeks development, I added a basic animation to showcase the Force field appearing and disappearing using a Timeline in the Force Field Blueprint. I like the option to have the Force Field have an indication of it activating and deactivating / If it isn't broken first. Finally doing the first SFX, I added a timeline for the 'Bounce' effect. Adjusting the duration and scale of the value, I attached the Bounce timeline to the Spawn System at Location node. Creating a Set Scalar Parameter Value On Materials I conjoined the Bounce Alpha to the Bounce timeline, enabling me to adjust the value of the Bounce. 
@@ -37,7 +37,7 @@ An issue I've now realized is I have no projectile in the scene to play test the
 
 
 
-**Week 4 **
+* **Week 4 **
 **_Presentation_**
 
 Onto the main SFX of the Force Field, I added a Niagara system for the Impact effect and a Niagara system for the ground of the object. Each system needed to be adjusted to imitate the 'impact' effect. The basic force field was completed. 
@@ -52,7 +52,7 @@ For future prototypes, I would like to experiment with the SFX of a breaking eff
 
 
 
-**Week 5 **
+* **Week 5 **
 _**Prototype 2 Resources + development**_
 
 https://www.youtube.com/watch?v=kdltrn5ArbA
@@ -63,7 +63,7 @@ Despite the variety of Chaos Destruction tutorials + examples, none of them go i
 
 
 
-**Week 6 **
+* **Week 6 **
 **_Prototype 2 Development + Finished_**
 
 
@@ -78,7 +78,7 @@ Although I got it to work, It wasn't the look of the effect I wanted. For my nex
 
 
 
-**Week 7 **
+* **Week 7 **
 _**Prototype 3 Development**_
 
 
@@ -88,7 +88,7 @@ To imitate the sturdy glass effect, I experimented with AnchorField and MasterFi
 Although this prototype had worked, I couldn't see myself using it again in the finished prototype. Its not an efficient feature and wouldn't be applicable for moving object, since the force field would probably be an accessory to the player, or deployed as an object, which would be the end goal. 
 
 
-**Week 8 **
+* **Week 8 **
 _**Prototype 4 Development **_
 
 https://github.com/techarthub/impact-decals
@@ -100,7 +100,7 @@ For my final prototype, I wanted to experiment with the Decal texture. For the f
 
 
 
-**Week 9 **
+* **Week 9 **
 _**Prototype 2-4 Finished + Presentation**_
 
 
