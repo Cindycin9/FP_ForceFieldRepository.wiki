@@ -59,9 +59,7 @@ https://www.youtube.com/watch?v=kdltrn5ArbA
 https://www.youtube.com/watch?v=EmvCTtYhHCg
 https://www.youtube.com/watch?v=ThZPXbEtNsE
 
-Despite the variety of Chaos Destruction tutorials + examples, none of them go into enough detail to make something advanced like a health related fracturing system i could implement into my game. I did look into creating a glass material that has adjustable values for the weight and thickness of the glass, I had alot of issues with the projectile I imported into the game which wasn't adjusting to the 'damage' I needed for the material to work. Therefore, I focused on adding the Health system instead. 
-
-
+Despite the variety of Chaos Destruction tutorials + examples, none of them go into enough detail to make something advanced like a health related fracturing system i could implement into my game. I did look into creating a glass material that has adjustable values for the weight and thickness of the glass, I had alot of issues with the projectile I imported into the game which wasn't adjusting to the 'damage' I needed for the material to work. Therefore, I focused on adding the Health system instead. i wasn't too sure on where to start with this feature, there were no tutorials online that were useful. Since they all focused on Player health and pickups. So Instead I wanted to see if I could merge the Impact effect with the Chaos Destruction object. 
 
 
 
@@ -72,8 +70,13 @@ Prototype 2 Development + Finished
 
 
 
+
 **Week 7 **
 Prototype 3 Development
+To imitate the sturdy glass effect, I experimented with AnchorField and MasterField so that the shattering is more sturdy on the sides on the force field. 
+
+Although this prototype had worked, I couldn't see myself using it again in the finished prototype. Its not an efficient feature and wouldn't be applicable for moving object, since the force field would probably be an accessory to the player, or a deployed object. 
+
 
 **Week 8 **
 Prototype 4 Development 
