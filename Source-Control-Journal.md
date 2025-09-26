@@ -38,7 +38,7 @@ An issue I've now realized is I have no projectile in the scene to play test the
 
 
 **Week 4 **
-_Presentation_
+**_Presentation_**
 
 Onto the main SFX of the Force Field, I added a Niagara system for the Impact effect and a Niagara system for the ground of the object. Each system needed to be adjusted to imitate the 'impact' effect. The basic force field was completed. 
 
@@ -53,35 +53,54 @@ For future prototypes, I would like to experiment with the SFX of a breaking eff
 
 
 **Week 5 **
-Prototype 2 Resources + development
+_**Prototype 2 Resources + development**_
 
 https://www.youtube.com/watch?v=kdltrn5ArbA
 https://www.youtube.com/watch?v=EmvCTtYhHCg
 https://www.youtube.com/watch?v=ThZPXbEtNsE
 
-Despite the variety of Chaos Destruction tutorials + examples, none of them go into enough detail to make something advanced like a health related fracturing system i could implement into my game. I did look into creating a glass material that has adjustable values for the weight and thickness of the glass, I had alot of issues with the projectile I imported into the game which wasn't adjusting to the 'damage' I needed for the material to work. Therefore, I focused on adding the Health system instead. i wasn't too sure on where to start with this feature, there were no tutorials online that were useful. Since they all focused on Player health and pickups. So Instead I wanted to see if I could merge the Impact effect with the Chaos Destruction object. 
+Despite the variety of Chaos Destruction tutorials + examples, none of them go into enough detail to make something advanced like a health related fracturing system i could implement into my game. I did look into creating a glass material that has adjustable values for the weight and thickness of the glass, I had alot of issues with the projectile I imported into the game which wasn't adjusting to the 'damage' I needed for the material to work. Therefore, I focused on adding the Health system instead. i wasn't too sure on where to start with this feature, there were no tutorials online that were useful. Since they all focused on Player health and pickups. 
 
 
 
 **Week 6 **
-Prototype 2 Development + Finished
+**_Prototype 2 Development + Finished_**
 
+
+
+Going back to the project after a break, I looked more into how I could use the Fracturing Geometry Collections.
+
+Looking at different VFX outcomes of projectile impact on the forcefield, I want to attempt to have a health system applied to the shield so it will fracture or break when health is 0. Before that, I tested out the Fracture feature of unreal. Selecting a new shpere and applying the ForceField Inst to it. Then, I apply a Uniform Fracture (Min and Max set to 80) and changed the mass to 100. ( So the destruction physics is aligned with the power of the Projectile) For the projectile to break the object, I needed to scale up the BP_ShooterProjectile sphere up from 0.5 to 1.5. ( The physics of the fracture is only applied to a certain amount of force )
+
+Although I got it to work, It wasn't the look of the effect I wanted. For my next prototype, I'll look more into how to add the health system to the shattering of the Chaos Destruction.
 
 
 
 
 
 **Week 7 **
-Prototype 3 Development
+_**Prototype 3 Development**_
+
+
+
 To imitate the sturdy glass effect, I experimented with AnchorField and MasterField so that the shattering is more sturdy on the sides on the force field. 
 
-Although this prototype had worked, I couldn't see myself using it again in the finished prototype. Its not an efficient feature and wouldn't be applicable for moving object, since the force field would probably be an accessory to the player, or a deployed object. 
+Although this prototype had worked, I couldn't see myself using it again in the finished prototype. Its not an efficient feature and wouldn't be applicable for moving object, since the force field would probably be an accessory to the player, or deployed as an object, which would be the end goal. 
 
 
 **Week 8 **
-Prototype 4 Development 
+_**Prototype 4 Development **_
+
+https://github.com/techarthub/impact-decals
+
+For my final prototype, I wanted to experiment with the Decal texture. For the force field to have fracturing, as well as a health system and SFX effects at the same time, the decal texture is the best option. Adding three texture samples 
+
+
+
+
+
 
 **Week 9 **
-Prototype 2-4 Finished + Presentation
+_**Prototype 2-4 Finished + Presentation**_
 
 
