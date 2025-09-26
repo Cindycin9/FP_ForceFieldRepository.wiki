@@ -5,7 +5,8 @@ The goal of this project was to develop prototypes of the responsiveness in SFX 
 
 
 **Week 1**
-Development research + resources
+_**Development research + resources**_
+
 https://www.youtube.com/watch?v=8QI6WLbrFEY
 https://www.youtube.com/watch?v=jsPI6nRn1_I
 
@@ -16,6 +17,7 @@ To start the development, I researched and gathered Youtube videos and previous 
 
 **Week 2**
 _**Developing Prototype 1**_
+
 Following the tutorial "Advanced Reactive Force Fields - with Niagara in UE5" by UnrealCG, I started the basic layout of the force field using a Sphere and applying a Material and Blueprint to it. For the texture of the force field I needed 4 main areas of each texture to give it that 'futuristic' look. 
 An issue I came across was not having the matching textures as the tutorial. This threw me off for a while, until i fixed the 'placeholder' textures I added by importing the Engine content.
 
@@ -31,7 +33,13 @@ An issue I've now realized is I have no projectile in the scene to play test the
 **Week 4 **
 _Presentation_
 
-Onto the main SFX of the Force Field, I added a Niagara system for the Impact effect and a Niagara system for the ground of the object. 
+Onto the main SFX of the Force Field, I added a Niagara system for the Impact effect and a Niagara system for the ground of the object. Each system needed to be adjusted to imitate the 'impact' effect. The basic force field was completed. 
+
+The main issues I've faced were missing textures and the play testing of the prototype. Other than that, the force field was very applicable and easy to replicate. Although there are limitations with the force fields realism, like how there is no cracking effect, its on a timer instead of reacting to the projectiles, it was a nice introduction to the resources I've gathered. 
+
+The feedback I got from my presentation was how far I could take the SFX. If I could make the Niagara system applicable with a Chaos destruction function, how realistic I could make the effects using free assets online. 
+
+For future prototypes, I would like to experiment with the SFX of breaking and a health system. 
 
 
 
